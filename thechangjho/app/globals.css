@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #FBF6EA;
+}
+
+/* dashed "order chit" perforation edge */
+.chit-edge {
+  background-image: radial-gradient(circle, #FBF6EA 2px, transparent 2.5px);
+  background-size: 14px 14px;
+  background-position: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
